@@ -166,3 +166,11 @@ toolenv
 server/server_cache.tar.gz
 .idea
 /server_docker/
+
+# archives / cache
+*.zip
+server_cache.zip
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
